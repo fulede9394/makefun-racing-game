@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbourlight Coast Loop — a top-down racing game</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hud">
+    <div class="hud-box" id="hud-left">
+      <div class="hud-label">LAP</div>
+      <div class="hud-big" id="hud-lap">1/3</div>
+      <div class="hud-sub" id="hud-pos">P5 / 5</div>
+    </div>
+    <div class="hud-box" id="hud-mid">
+      <div class="hud-label">TIME</div>
+      <div class="hud-big" id="hud-time">0:00.0</div>
+      <div class="hud-sub" id="hud-best">BEST —</div>
+    </div>
+    <div class="hud-box" id="hud-right">
+      <div class="hud-label">SPEED</div>
+      <div class="hud-big"><span id="hud-speed">0</span><span class="hud-unit"> km/h</span></div>
+      <div class="hud-sub" id="hud-gear">—</div>
+    </div>
+    <canvas id="minimap" width="220" height="140"></canvas>
+  </div>
+  <div id="banner" class="hidden"></div>
+  <div id="menu" class="overlay">
+    <h1>HARBOURLIGHT<br>COAST LOOP</h1>
+    <p class="tagline">Three laps around the bay. Brake early for the hairpin,<br>carry speed through the sweepers, beat four rivals.</p>
+    <button id="start-btn">START RACE</button>
+    <p class="controls">↑ / W accelerate &nbsp;·&nbsp; ↓ / S brake &nbsp;·&nbsp; ← → steer<br>SPACE handbrake &nbsp;·&nbsp; R restart &nbsp;·&nbsp; M sound &nbsp;·&nbsp; click to drive</p>
+  </div>
+  <div id="results" class="overlay hidden">
+    <h1 id="results-title">RACE COMPLETE</h1>
+    <p id="results-sub"></p>
+    <table id="results-table"></table>
+    <button id="restart-btn">RACE AGAIN</button>
+    <p class="controls">or press R</p>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
